@@ -1,5 +1,9 @@
 *.ex5
 *.log
+*.git
+*.vscode
+.Trash-1000/
+.Trash-1000/**
 
 !market/
 !market/**/*.ex5
